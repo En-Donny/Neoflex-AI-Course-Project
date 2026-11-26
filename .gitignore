@@ -1,0 +1,16 @@
+# Ignore temporary / binary files
+*.o
+*.obj
+*.a
+*.pyc
+*.log
+
+# Ignore temporary directories
+__pycache__
+
+
+*.ipynb
+
+.idea/
+*.venv
+*.env

@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>LLM Application</title>
+</head>
+<body>
+
+    <h2>Отправка запроса к LLM</h2>
+
+    <form id="llm-form">
+
+        <label>Выберите провайдера:</label>
+        <select id="provider" name="provider">
+            <option value="ollama">Ollama</option>
+            <option value="openai">OpenAI</option>
+            <!-- <option value="lmstudio">LM Studio</option> -->
+        </select>
+
+        <p>
+            <label>Введите запрос:</label>
+            <textarea name="prompt" required></textarea>
+        </p>
+
+        <p>
+            <label>Температура:</label>
+            <input
+                type="number"
+                name="temperature"
+                value="0.7"
+                min="0"
+                max="2"
+                step="0.1"
+            >
+        </p>
+
+        <button type="submit">Отправить</button>
+
+    </form>
+
+    <h3>Ответ модели:</h3>
+    <textarea id="result" rows="12" cols="70" readonly></textarea>
+
+    <script>
+        const models = {
+            ollama: "qwen3.5:4b",
+            openai: "qwen3.5:4b",
+        };
+
+        const form = document.getElementById("llm-form");
+        const result = document.getElementById("result");
+
+        form.addEventListener("submit", async function(event) {
+
+            // Отменяем стандартный переход на другую страницу
+            event.preventDefault();
+
+            const provider = document.getElementById("provider").value;
+            const model = models[provider];
+
+            const url = `/${provider}/${encodeURIComponent(model)}`;
+
+            // Собираем данные формы
+            const formData = new FormData(form);
+
+            result.value = "Ожидание ответа...";
+
+            try {
+                // Отправляем POST-запрос к FastAPI
+                const response = await fetch(url, {
+                    method: "POST",
+                    body: formData
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${await response.text()}`);
+                }
+
+                // Получаем JSON от FastAPI
+                const data = await response.json();
+
+                // Показываем ответ в textbox
+                result.value = JSON.stringify(data, null, 2);
+
+            } catch (error) {
+                result.value = "Ошибка: " + error.message;
+            }
+        });
+    </script>
+
+</body>
+</html>
