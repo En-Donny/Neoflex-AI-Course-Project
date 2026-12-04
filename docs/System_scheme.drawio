@@ -1,0 +1,210 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="OGe7OIk1blc7FHykIjls">
+    <mxGraphModel dx="-4751" dy="4362" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wvMtFTPP3WWEva2baj2V-7" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.511;entryY=-0.005;entryDx=0;entryDy=0;entryPerimeter=0;" target="wvMtFTPP3WWEva2baj2V-8" value="">
+          <mxGeometry relative="1" x="0.0233" as="geometry">
+            <mxPoint x="7854.375" y="-2989" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="User" vertex="1">
+          <mxGeometry height="77" width="38.5" x="7835" y="-3145" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Запрос" vertex="1">
+          <mxGeometry height="80" width="120" x="7793" y="-2997" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-58" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="7849" y="-2722.5" />
+              <mxPoint x="7492" y="-2722.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-59" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-60" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;followTerminals=1;" target="wvMtFTPP3WWEva2baj2V-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-62" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="7849" y="-2723.3" />
+              <mxPoint x="8131" y="-2723.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Оркестратор / AI-агент" vertex="1">
+          <mxGeometry height="60" width="174" x="7762" y="-2841" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-10" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.522;entryY=0.002;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="System prompt" vertex="1">
+          <mxGeometry height="47" width="96" x="7611" y="-2907" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-12" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-9">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
+            <Array as="points">
+              <mxPoint x="7659" y="-2810.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-27" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Модуль поиска по корпоративным регламентам и документации" vertex="1">
+          <mxGeometry height="60" width="154" x="7415" y="-2665" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-44" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Модуль анализа писем и подготовка обоснованных ответов" vertex="1">
+          <mxGeometry height="60" width="154" x="7627" y="-2665" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-49" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Модуль сбора и организации информации по сервисному случаю" vertex="1">
+          <mxGeometry height="60" width="154" x="7841" y="-2665" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-50" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Модуль подготовки технических запросов и гарантийных требований" vertex="1">
+          <mxGeometry height="60" width="154" x="8054" y="-2665" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Модуль проверки комплектности документов" vertex="1">
+          <mxGeometry height="60" width="154" x="8352" y="-2492.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-67" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-66">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="7492" y="-2269.3" />
+              <mxPoint x="7854.3" y="-2269.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-26" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Поиск нужного документа с помощью RAG" vertex="1">
+          <mxGeometry height="60" width="154" x="7415" y="-2438" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-45" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Анализ письма на предмет основных указанных проблем" vertex="1">
+          <mxGeometry height="60" width="154" x="7627" y="-2567" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-68" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-66">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="7704" y="-2269.2" />
+              <mxPoint x="7854.3" y="-2269.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Подготовка шаблона&amp;nbsp; обоснованного на корпоративных знаниях ответа. Подготовка для отправки пользователю на проверку" vertex="1">
+          <mxGeometry height="91" width="154" x="7627" y="-2469" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-64" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" x="-0.0135" as="geometry">
+            <Array as="points">
+              <mxPoint x="7113" y="-2760.1" />
+            </Array>
+            <mxPoint x="7843.77" y="-2752.62" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-65" connectable="0" parent="wvMtFTPP3WWEva2baj2V-64" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Оценка и логирование&lt;br&gt;действий AI-агента" vertex="1">
+          <mxGeometry relative="1" x="-0.1101" y="-1" as="geometry">
+            <mxPoint x="138" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-71" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="7113" y="-2238.3" />
+              <mxPoint x="7850.3" y="-2238.3" />
+            </Array>
+            <mxPoint x="7850.333333333334" y="-2230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-74" connectable="0" parent="wvMtFTPP3WWEva2baj2V-71" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Оценка и логирование&lt;br&gt;результатов работы&lt;br&gt;модулей при необходимости" vertex="1">
+          <mxGeometry relative="1" x="0.2147" y="-1" as="geometry">
+            <mxPoint x="-7" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Модуль оценки и мониторинга" vertex="1">
+          <mxGeometry height="60" width="154" x="7035" y="-2547" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-69" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-66">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="7918" y="-2269.2" />
+              <mxPoint x="7854.3" y="-2269.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Организация/добавление/удаление информации по конкретному сервисному случаю для дальнейшего удобного использования в других модулях" vertex="1">
+          <mxGeometry height="91" width="154" x="7841" y="-2469" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-70" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-66">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="8131" y="-2269.3" />
+              <mxPoint x="7854.3" y="-2269.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Анализ имеющейся истории по конкретному сервисному случаю и составление шаблона тех. запроса/гарант. требования на основе имеющихся правил составления подобных документов. Подготовка для отправки пользователю на проверку" vertex="1">
+          <mxGeometry height="169" width="154" x="8054" y="-2547" as="geometry" />
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-53" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-48" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=-0.006;entryY=0.314;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.012;exitY=0.434;exitDx=0;exitDy=0;exitPerimeter=0;" target="wvMtFTPP3WWEva2baj2V-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="8261.65" y="-2482.16" as="sourcePoint" />
+            <mxPoint x="8133" y="-2532" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-54" edge="1" parent="1" source="wvMtFTPP3WWEva2baj2V-17" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-48" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="8316" y="-2450" as="sourcePoint" />
+            <mxPoint x="8463" y="-2450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wvMtFTPP3WWEva2baj2V-66" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Ответ" vertex="1">
+          <mxGeometry height="80" width="120" x="7794.25" y="-2201" as="geometry" />
+        </mxCell>
+        <mxCell id="Goh4AnimQDHEZxF2bjnL-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FF66;strokeColor=#d6b656;" value="Корпоративные знания RAG" vertex="1">
+          <mxGeometry height="60" width="154" x="7235" y="-2547" as="geometry" />
+        </mxCell>
+        <mxCell id="Goh4AnimQDHEZxF2bjnL-2" edge="1" parent="1" source="Goh4AnimQDHEZxF2bjnL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;strokeColor=#33FF33;" target="wvMtFTPP3WWEva2baj2V-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Goh4AnimQDHEZxF2bjnL-3" edge="1" parent="1" source="Goh4AnimQDHEZxF2bjnL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.013;entryY=0.484;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#33FF33;strokeWidth=2;" target="wvMtFTPP3WWEva2baj2V-29">
+          <mxGeometry relative="1" x="-0.1386" as="geometry">
+            <Array as="points">
+              <mxPoint x="7610" y="-2517" />
+              <mxPoint x="7610" y="-2425" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Goh4AnimQDHEZxF2bjnL-4" edge="1" parent="1" source="Goh4AnimQDHEZxF2bjnL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#33FF33;strokeWidth=2;exitX=1.003;exitY=0.516;exitDx=0;exitDy=0;exitPerimeter=0;" target="wvMtFTPP3WWEva2baj2V-48">
+          <mxGeometry relative="1" x="0.2466" as="geometry">
+            <Array as="points">
+              <mxPoint x="7389.5" y="-2498.7" />
+            </Array>
+            <mxPoint x="7632" y="-2477" as="sourcePoint" />
+            <mxPoint x="7872" y="-2385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Goh4AnimQDHEZxF2bjnL-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Информация по сервисному случаю" vertex="1">
+          <mxGeometry height="60" width="154" x="8352" y="-2567" as="geometry" />
+        </mxCell>
+        <mxCell id="Goh4AnimQDHEZxF2bjnL-6" edge="1" parent="1" source="Goh4AnimQDHEZxF2bjnL-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.207;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wvMtFTPP3WWEva2baj2V-48">
+          <mxGeometry relative="1" x="0.0178" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
