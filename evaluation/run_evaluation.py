@@ -1,64 +1,109 @@
 
+import asyncio
 import json
 from pathlib import Path
-from tqdm import tqdm
+from time import perf_counter
+
+import aiohttp
 import pandas as pd
-import requests
+from tqdm.asyncio import tqdm_asyncio
 
 
 BASE_DIR = Path(__file__).resolve().parent
 DATASET_PATH = BASE_DIR / "dataset.xlsx"
-RESULTS_PATH = BASE_DIR / "results" / "baseline_results.xlsx"
+RESULTS_PATH = BASE_DIR / "prompt_engineering_results" / "v3_role.xlsx"
 
-URL = "http://127.0.0.1:8000/openai/qwen3.5:2b"
+URL = "http://127.0.0.1:8000/openai/qwen3.5:4b"
 TEMPERATURE = 0.7
+MAX_CONCURRENT_REQUESTS = 2
 
 
-def run_evaluation():
-    dataset = pd.read_excel(
-        DATASET_PATH, sheet_name="dataset", keep_default_na=False
+async def evaluate_row(session, semaphore, row):
+    question = row["question"]
+    context = row["context"]
+
+    prompt = (
+        f"Исходные данные:\n{context}\n\n"
+        f"Запрос пользователя:\n{question}"
+        if context else question
     )
-    results = []
 
-    for _, row in tqdm(
-        dataset.iterrows(),
-        total=len(dataset),
-        desc="Validation",
-        unit="request"
-    ):
-        question = row["question"]
-        context = row["context"]
-
-        prompt = (
-            f"Исходные данные:\n{context}\n\n"
-            f"Запрос пользователя:\n{question}"
-            if context else question
-        )
+    async with semaphore:
+        start_time = perf_counter()
 
         try:
-            response = requests.post(
+            async with session.post(
                 URL,
-                data={"prompt": prompt, "temperature": TEMPERATURE},
-                timeout=300
-            )
-            response.raise_for_status()
-            result = response.json()
+                data={
+                    "prompt": prompt,
+                    "temperature": TEMPERATURE
+                }
+            ) as response:
 
-            # FastAPI сейчас возвращает JSON в виде строки.
-            if isinstance(result, str):
-                result = json.loads(result)
+                response.raise_for_status()
+                result = await response.json()
 
-            result = json.dumps(result, ensure_ascii=False, indent=2)
+                if isinstance(result, str):
+                    result = json.loads(result)
 
-        except (requests.RequestException, ValueError) as error:
-            result = f"Ошибка: {error}"
+        except (aiohttp.ClientError, asyncio.TimeoutError, ValueError) as error:
+            result = {
+                "error_type": type(error).__name__,
+                "error_message": str(error)
+            }
+            print(f'{row["id"]}: {error!r}')
 
-        results.append({"Запрос": prompt, "Результат": result})
+        elapsed = perf_counter() - start_time
+
+    return {
+        "ID": row["id"],
+        "Запрос": prompt,
+        "Результат": json.dumps(
+            result, ensure_ascii=False, indent=2
+        ),
+        "prompt_tokens": result.get("prompt_tokens"),
+        "completion_tokens": result.get("completion_tokens"),
+        "total_tokens": result.get("total_tokens"),
+        "generation_time_s": result.get("generation_time_s"),
+        "request_time_s": elapsed,
+        "finish_reason": result.get("finish_reason")
+    }
+
+
+async def run_evaluation():
+    dataset = pd.read_excel(
+        DATASET_PATH,
+        sheet_name="dataset",
+        keep_default_na=False
+    )
+
+    semaphore = asyncio.Semaphore(MAX_CONCURRENT_REQUESTS)
+    timeout = aiohttp.ClientTimeout(total=300)
+
+    start_time = perf_counter()
+
+    async with aiohttp.ClientSession(timeout=timeout,
+    connector=aiohttp.TCPConnector(force_close=True)) as session:
+
+        tasks = [
+            evaluate_row(session, semaphore, row)
+            for _, row in dataset.iterrows()
+        ]
+
+        results = await tqdm_asyncio.gather(
+            *tasks,
+            desc="Validation",
+            unit="request"
+        )
+
+    total_time = perf_counter() - start_time
 
     RESULTS_PATH.parent.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(results).to_excel(RESULTS_PATH, index=False)
-    print(f"Результаты сохранены: {RESULTS_PATH}")
+
+    print(f"Total evaluation time: {total_time:.2f} s")
+    print(f"Results saved: {RESULTS_PATH}")
 
 
 if __name__ == "__main__":
-    run_evaluation()
+    asyncio.run(run_evaluation())

@@ -3,7 +3,7 @@ import json
 from json_repair import repair_json
 from openai import AsyncOpenAI
 from jinja2 import Template
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, ValidationError
 
 
 class LLMResponse(BaseModel):
@@ -12,21 +12,24 @@ class LLMResponse(BaseModel):
     question: str
     answer: str
     category: str
-    time: str
 
 
 class AsyncLLMConnectorBase:
     """
     Abstract class for describing of async connection to LLM-providers.
     """
-    def __init__(self, session, system_prompt_dir="./"):
+    def __init__(self,
+                 session,
+                 system_prompt_dir="./",
+                 system_prompt_name="SYSTEM_PROMPT.md"
+    ):
         self.session = session
         self.request_headers = {
             "Content-Type": "application/json"
         }
         
         self.system_prompt_dir = system_prompt_dir
-        self.system_prompt_name = "SYSTEM_PROMPT.md"
+        self.system_prompt_name = system_prompt_name
         prompt = ""
         if os.path.exists(os.path.join(self.system_prompt_dir,
                                 self.system_prompt_name)):
@@ -54,7 +57,13 @@ class AsyncLLMConnectorBase:
             )
 
         # Проверяем структуру и типы
-        validated = LLMResponse.model_validate(data)
+        try:
+            validated = LLMResponse.model_validate(data)
+
+        except ValidationError as error:
+            print("Ответ модели:", repr(data))
+            print("Ошибка валидации:", error)
+            raise
 
         # Возвращаем форматированный JSON
         return validated.model_dump_json(indent=2)
@@ -63,8 +72,12 @@ class OllamaManualLLMConnector(AsyncLLMConnectorBase):
     """
     Class for manual connecting, preparing and sending users' requests.
     """
-    def __init__(self, session, system_prompt_dir="./"):
-        super().__init__(session, system_prompt_dir)
+    def __init__(self,
+                 session,
+                 system_prompt_dir="./",
+                 system_prompt_name="SYSTEM_PROMPT.md"
+    ):
+        super().__init__(session, system_prompt_dir, system_prompt_name)
         self.base_url = "http://127.0.0.1:11434/api/"
         self.stable_connection = False
         self.generate_data = {
@@ -78,9 +91,8 @@ class OllamaManualLLMConnector(AsyncLLMConnectorBase):
                 "question": {"type": "string"},
                 "answer": {"type": "string"},
                 "category": {"type": "string"},
-                "time": {"type": "string"}
             },
-            "required": ["question", "answer", "category", "time"],
+            "required": ["question", "answer", "category"],
             "additionalProperties": False
         },
         "options": {
@@ -94,7 +106,7 @@ class OllamaManualLLMConnector(AsyncLLMConnectorBase):
             resp_status = response.status
             if resp_status == 200:
                 self.stable_connection = True
-                return await response.json()
+                return self.stable_connection
             else:
                 raise ConnectionError("Check Ollama server connection!")
 
@@ -116,10 +128,25 @@ class OllamaManualLLMConnector(AsyncLLMConnectorBase):
                 resp_status = response.status
                 if resp_status == 200:
                     resp = await response.json()
-                    return self.fix_json(resp['message']['content'])
+
+                    resp_info = {
+                        "prompt_tokens": resp.get("prompt_eval_count"),
+                        "completion_tokens": resp.get("eval_count"),
+                        "total_tokens": (
+                            resp["prompt_eval_count"] + resp["eval_count"]
+                            if "prompt_eval_count" in resp and "eval_count" in resp
+                            else None
+                        ),
+                        "finish_reason": resp.get("done_reason")
+                    }
+
+                    if resp.get("done_reason") == "length":
+                        return {"error": "Output tokens limit reached"}, resp_info
+
+                    return self.fix_json(resp["message"]["content"]), resp_info
                 else:
                     print(response.status)
-                    return {"error": "Something went wrong!"}
+                    return {"error": "Something went wrong!"}, {}
         else:
             raise ConnectionError("Check Ollama server connection!")
 
@@ -132,9 +159,10 @@ class AsyncOpenAIAPIConnector(AsyncLLMConnectorBase):
     def __init__(self,
                  session,
                  system_prompt_dir="./",
+                 system_prompt_name = "SYSTEM_PROMPT.md",
                  base_url="http://127.0.0.1:11434/v1",
                  api_key="ollama"):
-        super().__init__(session, system_prompt_dir)
+        super().__init__(session, system_prompt_dir, system_prompt_name)
         self.base_url = base_url
         self.api_key = api_key
         self.client = AsyncOpenAI(base_url=self.base_url, api_key=self.api_key)
@@ -143,6 +171,7 @@ class AsyncOpenAIAPIConnector(AsyncLLMConnectorBase):
         try:
             res = await self.client.models.list()
             self.stable_connection = True
+            return self.stable_connection
         except:
             raise ConnectionError("Check provider server connection!")
 
@@ -154,8 +183,9 @@ class AsyncOpenAIAPIConnector(AsyncLLMConnectorBase):
                     {"role": "system", "content": self.system_prompt},
                     {"role": "user", "content": prompt}
                 ],
+                # reasoning_effort="none",
                 temperature=temperature,
-                max_tokens=5000,
+                # max_tokens=10000,
                 response_format={
                     "type": "json_schema",
                     "json_schema": {
@@ -167,16 +197,28 @@ class AsyncOpenAIAPIConnector(AsyncLLMConnectorBase):
                                 "question": {"type": "string"},
                                 "answer": {"type": "string"},
                                 "category": {"type": "string"},
-                                "time": {"type": "string"}
                             },
-                            "required": ["question", "answer", "category", "time"],
+                            "required": ["question", "answer", "category"],
                             "additionalProperties": False
                         }
                     }
                 }
             )
-            if response.choices[0].finish_reason == "length":
-                return {"text": "Too complicated question! Model bumped into upper output tokens limit!"}
-            return self.fix_json(response.choices[0].message.content)
+            usage = response.usage
+            choice = response.choices[0]
+
+            resp_info = {
+                "prompt_tokens": usage.prompt_tokens if usage else None,
+                "completion_tokens": usage.completion_tokens if usage else None,
+                "total_tokens": usage.total_tokens if usage else None,
+                "finish_reason": choice.finish_reason
+            }
+
+            if choice.finish_reason == "length":
+                return {
+                    "error": "Output tokens limit reached"
+                }, resp_info
+
+            return self.fix_json(choice.message.content), resp_info
         else:
             raise ConnectionError("Check provider server connection!")

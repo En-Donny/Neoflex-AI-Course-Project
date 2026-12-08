@@ -1,8 +1,9 @@
 from pathlib import Path
 from typing import Literal
-
+import traceback
 import aiohttp
 import json
+from time import perf_counter
 from fastapi import FastAPI, Form, Request, Response
 from fastapi.responses import FileResponse
 from contextlib import asynccontextmanager
@@ -37,16 +38,45 @@ async def generate(
 ):
     global session
     if provider == "ollama":
-        llm_connector = OllamaManualLLMConnector(session,
-                                          system_prompt_dir="./llm_utils/")
+        llm_connector = OllamaManualLLMConnector(
+            session,
+            system_prompt_dir="./llm_utils/"
+        )
 
     elif provider == "openai":
-        llm_connector = AsyncOpenAIAPIConnector(None,
-                                            system_prompt_dir="./llm_utils/")
+        llm_connector = AsyncOpenAIAPIConnector(
+            None,
+            system_prompt_dir="./evaluation/prompts/",
+            system_prompt_name="v3_role.md"
+        )
     try:
         check = await llm_connector.connect()
-        return await llm_connector.generate(model, prompt, temperature)
-    except:
-        return {"error": "Something went wrong!"}
+
+        if check:
+            start_time = perf_counter()
+
+            result, resp_info = await llm_connector.generate(
+                model, prompt, temperature
+            )
+
+            finish_time = perf_counter() - start_time
+
+            if isinstance(result, str):
+                result = json.loads(result)
+
+            result.update(resp_info)
+            result["generation_time_s"] = finish_time
+
+            return result
+
+    except Exception as error:
+        traceback.print_exc()
+
+        return {
+            "error": str(error),
+            "error_type": type(error).__name__
+        }
+
     finally:
-        del llm_connector
+        if isinstance(llm_connector, AsyncOpenAIAPIConnector):
+            await llm_connector.client.close()
