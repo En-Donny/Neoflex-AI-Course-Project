@@ -34,7 +34,9 @@ async def generate(
     provider: Literal["ollama", "openai"],
     model: str,
     prompt: str = Form(...),
-    temperature: float = Form(...)
+    temperature: float = Form(...),
+    initial_data: str = Form(""),
+    files: list[str] | None = Form(None)
 ):
     global session
     if provider == "ollama":
@@ -47,16 +49,25 @@ async def generate(
         llm_connector = AsyncOpenAIAPIConnector(
             None,
             system_prompt_dir="./evaluation/prompts/",
-            system_prompt_name="v3_role.md"
+            system_prompt_name="v8_decomposition.md"
         )
     try:
         check = await llm_connector.connect()
-
+        print(llm_connector.system_prompt)
         if check:
+            structured_prompt = json.dumps(
+                {
+                    "initial_data": initial_data,
+                    "user_query": prompt,
+                    "files": files or []
+                },
+                ensure_ascii=False
+            )
+            print(structured_prompt)
             start_time = perf_counter()
 
             result, resp_info = await llm_connector.generate(
-                model, prompt, temperature
+                model, structured_prompt, temperature
             )
 
             finish_time = perf_counter() - start_time

@@ -15,4 +15,5 @@ __pycache__
 *.venv
 *.env
 
-prompt_engineering_results/
+**/prompt_engineering_results/*
+!**/prompt_engineering_results/.gitkeep

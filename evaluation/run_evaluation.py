@@ -11,7 +11,7 @@ from tqdm.asyncio import tqdm_asyncio
 
 BASE_DIR = Path(__file__).resolve().parent
 DATASET_PATH = BASE_DIR / "dataset.xlsx"
-RESULTS_PATH = BASE_DIR / "prompt_engineering_results" / "v3_role.xlsx"
+RESULTS_PATH = BASE_DIR / "prompt_engineering_results" / "v8_decomposition.xlsx"
 
 URL = "http://127.0.0.1:8000/openai/qwen3.5:4b"
 TEMPERATURE = 0.7
@@ -35,7 +35,8 @@ async def evaluate_row(session, semaphore, row):
             async with session.post(
                 URL,
                 data={
-                    "prompt": prompt,
+                    "prompt": question,
+                    "initial_data": context,
                     "temperature": TEMPERATURE
                 }
             ) as response:
@@ -55,6 +56,14 @@ async def evaluate_row(session, semaphore, row):
 
         elapsed = perf_counter() - start_time
 
+    prompt = json.dumps(
+        {
+            "initial_data": context,
+            "user_query": question,
+            "files": []
+        },
+        ensure_ascii=False
+    )
     return {
         "ID": row["id"],
         "Запрос": prompt,
