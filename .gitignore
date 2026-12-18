@@ -17,3 +17,9 @@ __pycache__
 
 **/prompt_engineering_results/*
 !**/prompt_engineering_results/.gitkeep
+
+
+*.npy
+.cache/
+/knowledge_base/documents/*
+!/knowledge_base/documents/.gitkeep

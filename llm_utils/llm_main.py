@@ -4,14 +4,16 @@ from json_repair import repair_json
 from openai import AsyncOpenAI
 from jinja2 import Template
 from pydantic import BaseModel, ConfigDict, ValidationError
-
+from pathlib import Path
 
 class LLMResponse(BaseModel):
+
     model_config = ConfigDict(extra="forbid")
 
     question: str
     answer: str
     category: str
+    evidence_docs: list[str]
 
 
 class AsyncLLMConnectorBase:
@@ -30,15 +32,19 @@ class AsyncLLMConnectorBase:
         
         self.system_prompt_dir = system_prompt_dir
         self.system_prompt_name = system_prompt_name
-        prompt = ""
-        if os.path.exists(os.path.join(self.system_prompt_dir,
-                                self.system_prompt_name)):
-            with open(
-                os.path.join(self.system_prompt_dir,
-                            self.system_prompt_name), "r", encoding="utf-8"
-            ) as file:
-                prompt = file.read()
-        self.system_prompt = Template(prompt).render()
+        
+        self.system_prompt = ""
+
+        if system_prompt_name is not None:
+
+            prompt_path = (
+                Path(system_prompt_dir) /
+                system_prompt_name
+            )
+
+            self.system_prompt = Template(
+                prompt_path.read_text(encoding="utf-8")
+            ).render()
 
     async def connect(self):
         raise NotImplementedError
@@ -85,19 +91,10 @@ class OllamaManualLLMConnector(AsyncLLMConnectorBase):
             "messages": [],
             "stream": False,
 
-            "format": {
-            "type": "object",
-            "properties": {
-                "question": {"type": "string"},
-                "answer": {"type": "string"},
-                "category": {"type": "string"},
-            },
-            "required": ["question", "answer", "category"],
-            "additionalProperties": False
-        },
-        "options": {
-            "temperature": 0.7
-        }
+            "format": LLMResponse.model_json_schema(),
+            "options": {
+                "temperature": 0.7
+            }
     }
 
     async def connect(self):
@@ -191,16 +188,7 @@ class AsyncOpenAIAPIConnector(AsyncLLMConnectorBase):
                     "json_schema": {
                         "name": "answer_format",
                         "strict": True,
-                        "schema": {
-                            "type": "object",
-                            "properties": {
-                                "question": {"type": "string"},
-                                "answer": {"type": "string"},
-                                "category": {"type": "string"},
-                            },
-                            "required": ["question", "answer", "category"],
-                            "additionalProperties": False
-                        }
+                        "schema": LLMResponse.model_json_schema()
                     }
                 }
             )
@@ -222,3 +210,21 @@ class AsyncOpenAIAPIConnector(AsyncLLMConnectorBase):
             return self.fix_json(choice.message.content), resp_info
         else:
             raise ConnectionError("Check provider server connection!")
+
+
+    async def embeddings(
+            self, model: str, texts: list[str]
+    ) -> list[list[float]]:
+
+        response = await self.client.embeddings.create(
+            model=model,
+            input=texts
+        )
+
+        return [
+            item.embedding
+            for item in sorted(
+                response.data,
+                key=lambda x: x.index
+            )
+        ]

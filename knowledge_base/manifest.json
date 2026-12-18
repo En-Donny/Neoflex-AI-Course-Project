@@ -1,0 +1,2431 @@
+{
+  "version": "1.0",
+  "synthetic": true,
+  "documents": [
+    {
+      "doc_id": "A-04_v1",
+      "code": "A-04",
+      "title": "Копирование рекламных материалов",
+      "revision": 1,
+      "status": "archived",
+      "revision_date": null,
+      "department": "Отдел маркетинга",
+      "type": "Инструкция",
+      "scope": "Старые тиражи буклетов",
+      "access": "internal_training",
+      "path": "documents/A-04_v1.txt",
+      "words": 78,
+      "bytes": 1189,
+      "sha256": "88bd0e728addf9d9350a55edff9a6eb37bb43b3b4e527118aca54576897194a6",
+      "related": [
+        "D-07_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "A-04_v1#s1",
+          "heading": "Область применения",
+          "start": 175,
+          "end": 441
+        },
+        {
+          "section_id": "A-04_v1#s2",
+          "heading": "Хранение",
+          "start": 443,
+          "end": 645
+        }
+      ]
+    },
+    {
+      "doc_id": "B-06_v1",
+      "code": "B-06",
+      "title": "Возобновление работы после перерыва",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Сервисная служба",
+      "type": "Инструкция",
+      "scope": "Рабочие задачи, проекты писем и гарантийные дела",
+      "access": "internal_training",
+      "path": "documents/B-06_v1.txt",
+      "words": 510,
+      "bytes": 7656,
+      "sha256": "9559e7722ef555797ed3e8369db74577d24cd17c7361eef272de7a013d139f7a",
+      "related": [
+        "D-01_v1",
+        "D-07_v1",
+        "C-01_v1",
+        "W-00_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "B-06_v1#s1",
+          "heading": "Назначение",
+          "start": 208,
+          "end": 673
+        },
+        {
+          "section_id": "B-06_v1#s2",
+          "heading": "Запись перед перерывом",
+          "start": 675,
+          "end": 1135
+        },
+        {
+          "section_id": "B-06_v1#s3",
+          "heading": "Поиск задачи",
+          "start": 1137,
+          "end": 1602
+        },
+        {
+          "section_id": "B-06_v1#s4",
+          "heading": "Сверка истории",
+          "start": 1604,
+          "end": 2061
+        },
+        {
+          "section_id": "B-06_v1#s5",
+          "heading": "Актуальная версия",
+          "start": 2063,
+          "end": 2461
+        },
+        {
+          "section_id": "B-06_v1#s6",
+          "heading": "Выбор следующего действия",
+          "start": 2463,
+          "end": 2954
+        },
+        {
+          "section_id": "B-06_v1#s7",
+          "heading": "Сводка для передачи",
+          "start": 2956,
+          "end": 3447
+        },
+        {
+          "section_id": "B-06_v1#s8",
+          "heading": "Завершение",
+          "start": 3449,
+          "end": 4138
+        }
+      ]
+    },
+    {
+      "doc_id": "C-01_v1",
+      "code": "C-01",
+      "title": "Подготовка ответа на претензию клиента",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Клиентская служба",
+      "type": "Положение",
+      "scope": "Входящая претензия и согласование исходящего письма",
+      "access": "internal_training",
+      "path": "documents/C-01_v1.txt",
+      "words": 507,
+      "bytes": 7520,
+      "sha256": "05e37e5d0cf9ff53f68d3270d2fad92c047b2a9b08f1d251f1fef57213746812",
+      "related": [
+        "C-03_v1",
+        "C-09_v1",
+        "C-12_v1",
+        "G-11_v1",
+        "S-07_v1",
+        "D-05_v1",
+        "D-07_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "C-01_v1#s1",
+          "heading": "Регистрация",
+          "start": 214,
+          "end": 664
+        },
+        {
+          "section_id": "C-01_v1#s2",
+          "heading": "Выделение требований",
+          "start": 666,
+          "end": 1097
+        },
+        {
+          "section_id": "C-01_v1#s3",
+          "heading": "Проверка фактов",
+          "start": 1099,
+          "end": 1547
+        },
+        {
+          "section_id": "C-01_v1#s4",
+          "heading": "Подбор оснований",
+          "start": 1549,
+          "end": 2031
+        },
+        {
+          "section_id": "C-01_v1#s5",
+          "heading": "Структура письма",
+          "start": 2033,
+          "end": 2504
+        },
+        {
+          "section_id": "C-01_v1#s6",
+          "heading": "Деловой стиль",
+          "start": 2506,
+          "end": 2936
+        },
+        {
+          "section_id": "C-01_v1#s7",
+          "heading": "Проверка проекта",
+          "start": 2938,
+          "end": 3403
+        },
+        {
+          "section_id": "C-01_v1#s8",
+          "heading": "Исправления и выпуск",
+          "start": 3405,
+          "end": 4079
+        }
+      ]
+    },
+    {
+      "doc_id": "C-02_v1",
+      "code": "C-02",
+      "title": "Регистрация расходов на такси",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Клиентская служба",
+      "type": "Положение",
+      "scope": "Первичная приёмка чеков",
+      "access": "internal_training",
+      "path": "documents/C-02_v1.txt",
+      "words": 76,
+      "bytes": 1073,
+      "sha256": "1c54c001696e1edd8f0feb4debe67bae9ca45f02c899612303f1d855c71b4785",
+      "related": [
+        "C-09_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "C-02_v1#s1",
+          "heading": "Приём",
+          "start": 177,
+          "end": 410
+        },
+        {
+          "section_id": "C-02_v1#s2",
+          "heading": "Проверка",
+          "start": 412,
+          "end": 588
+        }
+      ]
+    },
+    {
+      "doc_id": "C-03_v1",
+      "code": "C-03",
+      "title": "Несколько требований в одном обращении",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Клиентская служба",
+      "type": "Положение",
+      "scope": "Регистрация составных претензий",
+      "access": "internal_training",
+      "path": "documents/C-03_v1.txt",
+      "words": 171,
+      "bytes": 2430,
+      "sha256": "1e109a04c63b6b62c6d0f300e11508243d349e7fdbb9c16eb6486adb76664a9c",
+      "related": [
+        "C-01_v1",
+        "C-09_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "C-03_v1#s1",
+          "heading": "Разбор письма",
+          "start": 194,
+          "end": 436
+        },
+        {
+          "section_id": "C-03_v1#s2",
+          "heading": "Суммы",
+          "start": 438,
+          "end": 805
+        },
+        {
+          "section_id": "C-03_v1#s3",
+          "heading": "Назначение",
+          "start": 807,
+          "end": 1062
+        },
+        {
+          "section_id": "C-03_v1#s4",
+          "heading": "Письмо",
+          "start": 1064,
+          "end": 1320
+        }
+      ]
+    },
+    {
+      "doc_id": "C-09_v1",
+      "code": "C-09",
+      "title": "Рассмотрение требований о компенсации расходов",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Клиентская служба",
+      "type": "Положение",
+      "scope": "Денежные требования клиентов",
+      "access": "internal_training",
+      "path": "documents/C-09_v1.txt",
+      "words": 314,
+      "bytes": 4650,
+      "sha256": "a9a6829be283a515a3ffc6fd5c061219a444208669ee636e9e568a30d4424fb0",
+      "related": [
+        "C-02_v1",
+        "C-03_v1",
+        "E-04_v2",
+        "S-03_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "C-09_v1#s1",
+          "heading": "Назначение",
+          "start": 199,
+          "end": 576
+        },
+        {
+          "section_id": "C-09_v1#s2",
+          "heading": "Состав обращения",
+          "start": 578,
+          "end": 934
+        },
+        {
+          "section_id": "C-09_v1#s3",
+          "heading": "Проверка расходов",
+          "start": 936,
+          "end": 1275
+        },
+        {
+          "section_id": "C-09_v1#s4",
+          "heading": "Эвакуация",
+          "start": 1277,
+          "end": 1568
+        },
+        {
+          "section_id": "C-09_v1#s5",
+          "heading": "Такси",
+          "start": 1570,
+          "end": 1957
+        },
+        {
+          "section_id": "C-09_v1#s6",
+          "heading": "Письмо и контроль",
+          "start": 1959,
+          "end": 2521
+        }
+      ]
+    },
+    {
+      "doc_id": "C-12_v1",
+      "code": "C-12",
+      "title": "Обращение о повреждении кузова",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Клиентская служба",
+      "type": "Положение",
+      "scope": "Повреждение, обнаруженное после визита",
+      "access": "internal_training",
+      "path": "documents/C-12_v1.txt",
+      "words": 172,
+      "bytes": 2511,
+      "sha256": "86dde8d16ae39b3779121a252b50e295fac0c1080698bd066554b82de764fc37",
+      "related": [
+        "C-01_v1",
+        "C-09_v1",
+        "D-06_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "C-12_v1#s1",
+          "heading": "Приём сообщения",
+          "start": 193,
+          "end": 496
+        },
+        {
+          "section_id": "C-12_v1#s2",
+          "heading": "Источники",
+          "start": 498,
+          "end": 803
+        },
+        {
+          "section_id": "C-12_v1#s3",
+          "heading": "Сопоставление",
+          "start": 805,
+          "end": 1046
+        },
+        {
+          "section_id": "C-12_v1#s4",
+          "heading": "Решение",
+          "start": 1048,
+          "end": 1364
+        }
+      ]
+    },
+    {
+      "doc_id": "D-01_v1",
+      "code": "D-01",
+      "title": "Ведение материалов сервисного случая",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Служба документооборота",
+      "type": "Инструкция",
+      "scope": "Доступ, добавление, перенос и удаление файлов",
+      "access": "internal_training",
+      "path": "documents/D-01_v1.txt",
+      "words": 509,
+      "bytes": 7670,
+      "sha256": "31429a59d56247c24186d840a2a2fbd99cb87062cc7b557706d90e64a54900fc",
+      "related": [
+        "D-05_v1",
+        "D-06_v1",
+        "D-07_v1",
+        "D-08_v1",
+        "B-06_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "D-01_v1#s1",
+          "heading": "Единица учёта",
+          "start": 213,
+          "end": 677
+        },
+        {
+          "section_id": "D-01_v1#s2",
+          "heading": "Полномочия",
+          "start": 679,
+          "end": 1173
+        },
+        {
+          "section_id": "D-01_v1#s3",
+          "heading": "Выбор назначения",
+          "start": 1175,
+          "end": 1642
+        },
+        {
+          "section_id": "D-01_v1#s4",
+          "heading": "Добавление",
+          "start": 1644,
+          "end": 2081
+        },
+        {
+          "section_id": "D-01_v1#s5",
+          "heading": "Исправление привязки",
+          "start": 2083,
+          "end": 2577
+        },
+        {
+          "section_id": "D-01_v1#s6",
+          "heading": "Удаление",
+          "start": 2579,
+          "end": 3080
+        },
+        {
+          "section_id": "D-01_v1#s7",
+          "heading": "Журнал действий",
+          "start": 3082,
+          "end": 3512
+        },
+        {
+          "section_id": "D-01_v1#s8",
+          "heading": "Возобновление работы",
+          "start": 3514,
+          "end": 4152
+        }
+      ]
+    },
+    {
+      "doc_id": "D-05_v1",
+      "code": "D-05",
+      "title": "Выдача истории обслуживания и защита данных",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Служба документооборота",
+      "type": "Положение",
+      "scope": "Обращения владельцев и их представителей",
+      "access": "internal_training",
+      "path": "documents/D-05_v1.txt",
+      "words": 312,
+      "bytes": 4749,
+      "sha256": "a4249b11b7339a80cc3d5760592c62af760a87a12d603f5cc2338280c264ee42",
+      "related": [
+        "D-01_v1",
+        "D-06_v1",
+        "C-01_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "D-05_v1#s1",
+          "heading": "Предмет",
+          "start": 214,
+          "end": 551
+        },
+        {
+          "section_id": "D-05_v1#s2",
+          "heading": "Проверка заявителя",
+          "start": 553,
+          "end": 919
+        },
+        {
+          "section_id": "D-05_v1#s3",
+          "heading": "Смена владельца",
+          "start": 921,
+          "end": 1275
+        },
+        {
+          "section_id": "D-05_v1#s4",
+          "heading": "Подготовка выписки",
+          "start": 1277,
+          "end": 1703
+        },
+        {
+          "section_id": "D-05_v1#s5",
+          "heading": "Пределы поиска",
+          "start": 1705,
+          "end": 2071
+        },
+        {
+          "section_id": "D-05_v1#s6",
+          "heading": "Передача",
+          "start": 2073,
+          "end": 2567
+        }
+      ]
+    },
+    {
+      "doc_id": "D-06_v1",
+      "code": "D-06",
+      "title": "Фотоматериалы сервисного случая",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Служба документооборота",
+      "type": "Инструкция",
+      "scope": "Съёмка и проверка изображений",
+      "access": "internal_training",
+      "path": "documents/D-06_v1.txt",
+      "words": 173,
+      "bytes": 2519,
+      "sha256": "4d78b045eede2cea9a112c5878c4d6170cac3c48a4c9092e5cb01d50ef709aab",
+      "related": [
+        "D-01_v1",
+        "D-05_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "D-06_v1#s1",
+          "heading": "Постановка задачи",
+          "start": 192,
+          "end": 535
+        },
+        {
+          "section_id": "D-06_v1#s2",
+          "heading": "Получение",
+          "start": 537,
+          "end": 834
+        },
+        {
+          "section_id": "D-06_v1#s3",
+          "heading": "Контроль качества",
+          "start": 836,
+          "end": 1129
+        },
+        {
+          "section_id": "D-06_v1#s4",
+          "heading": "Передача",
+          "start": 1131,
+          "end": 1370
+        }
+      ]
+    },
+    {
+      "doc_id": "D-07_v1",
+      "code": "D-07",
+      "title": "Версии документов и отзыв согласования",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Служба документооборота",
+      "type": "Инструкция",
+      "scope": "Акты, письма и внутренние шаблоны",
+      "access": "internal_training",
+      "path": "documents/D-07_v1.txt",
+      "words": 172,
+      "bytes": 2566,
+      "sha256": "598b1b81b3e6624bd0a86e06d5c8c9a7f037743594aae9ff723f81027d26a3a0",
+      "related": [
+        "D-01_v1",
+        "B-06_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "D-07_v1#s1",
+          "heading": "Карточка версии",
+          "start": 203,
+          "end": 460
+        },
+        {
+          "section_id": "D-07_v1#s2",
+          "heading": "Решение",
+          "start": 462,
+          "end": 815
+        },
+        {
+          "section_id": "D-07_v1#s3",
+          "heading": "Выбор экземпляра",
+          "start": 817,
+          "end": 1151
+        },
+        {
+          "section_id": "D-07_v1#s4",
+          "heading": "Передача",
+          "start": 1153,
+          "end": 1391
+        }
+      ]
+    },
+    {
+      "doc_id": "D-08_v1",
+      "code": "D-08",
+      "title": "Приём файлов и разрешение конфликтов имён",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Служба документооборота",
+      "type": "Инструкция",
+      "scope": "Загрузка материалов в карточку случая",
+      "access": "internal_training",
+      "path": "documents/D-08_v1.txt",
+      "words": 314,
+      "bytes": 4431,
+      "sha256": "54b691e6b84b546940e6eba75b84571d8dee4f723116d08b27462bb70f610fe5",
+      "related": [
+        "D-01_v1",
+        "D-07_v1",
+        "D-06_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "D-08_v1#s1",
+          "heading": "Назначение",
+          "start": 210,
+          "end": 546
+        },
+        {
+          "section_id": "D-08_v1#s2",
+          "heading": "Проверка совпадений",
+          "start": 548,
+          "end": 914
+        },
+        {
+          "section_id": "D-08_v1#s3",
+          "heading": "Дубликат",
+          "start": 916,
+          "end": 1257
+        },
+        {
+          "section_id": "D-08_v1#s4",
+          "heading": "Конфликт имён",
+          "start": 1259,
+          "end": 1639
+        },
+        {
+          "section_id": "D-08_v1#s5",
+          "heading": "Контроль записи",
+          "start": 1641,
+          "end": 1929
+        },
+        {
+          "section_id": "D-08_v1#s6",
+          "heading": "Итог партии",
+          "start": 1931,
+          "end": 2417
+        }
+      ]
+    },
+    {
+      "doc_id": "E-04_v1",
+      "code": "E-04",
+      "title": "Возмещение расходов на эвакуацию",
+      "revision": 1,
+      "status": "archived",
+      "revision_date": "2024-01-15",
+      "department": "Клиентская служба",
+      "type": "Регламент",
+      "scope": "Прежние полномочия мастера",
+      "access": "internal_training",
+      "path": "documents/E-04_v1.txt",
+      "words": 169,
+      "bytes": 2346,
+      "sha256": "54a7c8cee67b08ff5bf642e7166241018568c3562a928bf9f66ccd4fae4e1a5c",
+      "related": [
+        "E-04_v2"
+      ],
+      "sections": [
+        {
+          "section_id": "E-04_v1#s1",
+          "heading": "Приём документов",
+          "start": 205,
+          "end": 532
+        },
+        {
+          "section_id": "E-04_v1#s2",
+          "heading": "Предел полномочий",
+          "start": 534,
+          "end": 844
+        },
+        {
+          "section_id": "E-04_v1#s3",
+          "heading": "Запись решения",
+          "start": 846,
+          "end": 1036
+        },
+        {
+          "section_id": "E-04_v1#s4",
+          "heading": "Отмена",
+          "start": 1038,
+          "end": 1285
+        }
+      ],
+      "replaced_by": "E-04_v2"
+    },
+    {
+      "doc_id": "E-04_v2",
+      "code": "E-04",
+      "title": "Возмещение расходов на эвакуацию",
+      "revision": 2,
+      "status": "active",
+      "revision_date": "2025-03-01",
+      "department": "Клиентская служба",
+      "type": "Регламент",
+      "scope": "Спорные расходы на перевозку автомобиля",
+      "access": "internal_training",
+      "path": "documents/E-04_v2.txt",
+      "words": 181,
+      "bytes": 2535,
+      "sha256": "9d2543d521bf918950af07e4c8f4a5b74a1c2ae6229b6cef3d2777ab5987ac3d",
+      "related": [
+        "C-09_v1",
+        "C-01_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "E-04_v2#s1",
+          "heading": "Основания для рассмотрения",
+          "start": 222,
+          "end": 545
+        },
+        {
+          "section_id": "E-04_v2#s2",
+          "heading": "Полномочия",
+          "start": 547,
+          "end": 804
+        },
+        {
+          "section_id": "E-04_v2#s3",
+          "heading": "Состав обращения",
+          "start": 806,
+          "end": 1067
+        },
+        {
+          "section_id": "E-04_v2#s4",
+          "heading": "Сообщение результата",
+          "start": 1069,
+          "end": 1387
+        }
+      ],
+      "replaces": "E-04_v1"
+    },
+    {
+      "doc_id": "G-01_v1",
+      "code": "G-01",
+      "title": "Оформление отказа при подтверждённом износе",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Регламент",
+      "scope": "Бесспорный износ расходной детали",
+      "access": "internal_training",
+      "path": "documents/G-01_v1.txt",
+      "words": 169,
+      "bytes": 2646,
+      "sha256": "01b46d40a88654c0bd30385ab3599ce3b7820455a4ce02cab6116b3641b1b142",
+      "related": [
+        "G-12_v3",
+        "C-01_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "G-01_v1#s1",
+          "heading": "Назначение",
+          "start": 202,
+          "end": 432
+        },
+        {
+          "section_id": "G-01_v1#s2",
+          "heading": "Проверка осмотра",
+          "start": 434,
+          "end": 678
+        },
+        {
+          "section_id": "G-01_v1#s3",
+          "heading": "Содержание письма",
+          "start": 680,
+          "end": 973
+        },
+        {
+          "section_id": "G-01_v1#s4",
+          "heading": "Основание отказа",
+          "start": 975,
+          "end": 1211
+        },
+        {
+          "section_id": "G-01_v1#s5",
+          "heading": "Согласование",
+          "start": 1213,
+          "end": 1434
+        }
+      ]
+    },
+    {
+      "doc_id": "G-02_v1",
+      "code": "G-02",
+      "title": "Рассмотрение спорного гарантийного случая",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Регламент",
+      "scope": "Неопределённый статус гарантии",
+      "access": "internal_training",
+      "path": "documents/G-02_v1.txt",
+      "words": 169,
+      "bytes": 2651,
+      "sha256": "9da90fe220f70a5c45496aeb24c5ddafb5695764c5afe8d241b3110588d2f07e",
+      "related": [
+        "G-11_v1",
+        "G-12_v3",
+        "G-21_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "G-02_v1#s1",
+          "heading": "Открытие рассмотрения",
+          "start": 197,
+          "end": 497
+        },
+        {
+          "section_id": "G-02_v1#s2",
+          "heading": "Материалы",
+          "start": 499,
+          "end": 799
+        },
+        {
+          "section_id": "G-02_v1#s3",
+          "heading": "Разграничение функций",
+          "start": 801,
+          "end": 1094
+        },
+        {
+          "section_id": "G-02_v1#s4",
+          "heading": "Ответ клиенту",
+          "start": 1096,
+          "end": 1430
+        }
+      ]
+    },
+    {
+      "doc_id": "G-11_v1",
+      "code": "G-11",
+      "title": "Уведомление о регистрации претензии",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Регламент",
+      "scope": "Первичный ответ по спорной гарантии",
+      "access": "internal_training",
+      "path": "documents/G-11_v1.txt",
+      "words": 82,
+      "bytes": 1218,
+      "sha256": "bcf00148855590e7d456d04956e4f35d82b39a6ff4378a6f014e1f63c2fb5b56",
+      "related": [
+        "C-01_v1",
+        "G-02_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "G-11_v1#s1",
+          "heading": "Содержание",
+          "start": 196,
+          "end": 423
+        },
+        {
+          "section_id": "G-11_v1#s2",
+          "heading": "Ограничения",
+          "start": 425,
+          "end": 662
+        }
+      ]
+    },
+    {
+      "doc_id": "G-12_v3",
+      "code": "G-12",
+      "title": "Гарантийное рассмотрение расходных деталей",
+      "revision": 3,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Регламент",
+      "scope": "Износ, производственный дефект и пределы согласования",
+      "access": "internal_training",
+      "path": "documents/G-12_v3.txt",
+      "words": 513,
+      "bytes": 7638,
+      "sha256": "155f9c30ca8b820e9fa74a1b76b9b6d8d8b9170f0549c8505273104bb3103e4a",
+      "related": [
+        "G-01_v1",
+        "G-02_v1",
+        "G-21_v1",
+        "C-01_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "G-12_v3#s1",
+          "heading": "Предмет регулирования",
+          "start": 221,
+          "end": 686
+        },
+        {
+          "section_id": "G-12_v3#s2",
+          "heading": "Первичная запись",
+          "start": 688,
+          "end": 1201
+        },
+        {
+          "section_id": "G-12_v3#s3",
+          "heading": "Описание детали",
+          "start": 1203,
+          "end": 1697
+        },
+        {
+          "section_id": "G-12_v3#s4",
+          "heading": "Покрытие и исключение",
+          "start": 1699,
+          "end": 2245
+        },
+        {
+          "section_id": "G-12_v3#s5",
+          "heading": "Содержание заключения",
+          "start": 2247,
+          "end": 2771
+        },
+        {
+          "section_id": "G-12_v3#s6",
+          "heading": "Передача на рассмотрение",
+          "start": 2773,
+          "end": 3229
+        },
+        {
+          "section_id": "G-12_v3#s7",
+          "heading": "Общение с клиентом",
+          "start": 3231,
+          "end": 3661
+        },
+        {
+          "section_id": "G-12_v3#s8",
+          "heading": "Предел решения",
+          "start": 3663,
+          "end": 4140
+        }
+      ]
+    },
+    {
+      "doc_id": "G-21_v1",
+      "code": "G-21",
+      "title": "Стороннее вмешательство и причина неисправности",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Регламент",
+      "scope": "Спорная связь неисправности с доработкой",
+      "access": "internal_training",
+      "path": "documents/G-21_v1.txt",
+      "words": 303,
+      "bytes": 4599,
+      "sha256": "ae2e070d956705aeebb4be622acfca56182dbbc23332549f2f9126f5060a8036",
+      "related": [
+        "G-02_v1",
+        "T-01_v1",
+        "D-06_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "G-21_v1#s1",
+          "heading": "Назначение",
+          "start": 213,
+          "end": 527
+        },
+        {
+          "section_id": "G-21_v1#s2",
+          "heading": "Запись наблюдений",
+          "start": 529,
+          "end": 816
+        },
+        {
+          "section_id": "G-21_v1#s3",
+          "heading": "Работа диагноста",
+          "start": 818,
+          "end": 1227
+        },
+        {
+          "section_id": "G-21_v1#s4",
+          "heading": "Основание решения",
+          "start": 1229,
+          "end": 1627
+        },
+        {
+          "section_id": "G-21_v1#s5",
+          "heading": "Неустановленная связь",
+          "start": 1629,
+          "end": 2075
+        },
+        {
+          "section_id": "G-21_v1#s6",
+          "heading": "После ответа",
+          "start": 2077,
+          "end": 2487
+        }
+      ]
+    },
+    {
+      "doc_id": "IT-01_v1",
+      "code": "IT-01",
+      "title": "Срок действия пароля",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Служба поддержки",
+      "type": "Инструкция",
+      "scope": "Личные учётные записи портала",
+      "access": "internal_training",
+      "path": "documents/IT-01_v1.txt",
+      "words": 76,
+      "bytes": 1065,
+      "sha256": "5a6752c4e2ddb138d6da51e73d8c364eafed07fa1145727caf3e57e8977dad4b",
+      "related": [
+        "IT-02_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "IT-01_v1#s1",
+          "heading": "Периодичность",
+          "start": 175,
+          "end": 419
+        },
+        {
+          "section_id": "IT-01_v1#s2",
+          "heading": "Нарушение доступа",
+          "start": 421,
+          "end": 583
+        }
+      ]
+    },
+    {
+      "doc_id": "IT-02_v1",
+      "code": "IT-02",
+      "title": "Восстановление доступа к порталу",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Служба поддержки",
+      "type": "Инструкция",
+      "scope": "Блокировка личной записи",
+      "access": "internal_training",
+      "path": "documents/IT-02_v1.txt",
+      "words": 80,
+      "bytes": 1121,
+      "sha256": "81ad6c580b7ba4c707e644d6ca9494dba511024ff7b45307d58b03a15905cae2",
+      "related": [
+        "IT-01_v1",
+        "IT-03_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "IT-02_v1#s1",
+          "heading": "Заявка",
+          "start": 182,
+          "end": 402
+        },
+        {
+          "section_id": "IT-02_v1#s2",
+          "heading": "Восстановление",
+          "start": 404,
+          "end": 613
+        }
+      ]
+    },
+    {
+      "doc_id": "IT-03_v1",
+      "code": "IT-03",
+      "title": "Регистрация сбоя сервисного портала",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Служба поддержки",
+      "type": "Инструкция",
+      "scope": "Неудачная передача документов",
+      "access": "internal_training",
+      "path": "documents/IT-03_v1.txt",
+      "words": 168,
+      "bytes": 2380,
+      "sha256": "b46506a55f89ef1696ef19d501c1c48fa62a81eb1609c27fabaac0ddd7a23354",
+      "related": [
+        "W-08_v1",
+        "IT-02_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "IT-03_v1#s1",
+          "heading": "Сведения для поддержки",
+          "start": 190,
+          "end": 474
+        },
+        {
+          "section_id": "IT-03_v1#s2",
+          "heading": "Журнал",
+          "start": 476,
+          "end": 771
+        },
+        {
+          "section_id": "IT-03_v1#s3",
+          "heading": "Номер обращения",
+          "start": 773,
+          "end": 1027
+        },
+        {
+          "section_id": "IT-03_v1#s4",
+          "heading": "Заключение",
+          "start": 1029,
+          "end": 1297
+        }
+      ]
+    },
+    {
+      "doc_id": "K-01_v1",
+      "code": "K-01",
+      "title": "Хранение ключей на приёмке",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Приёмка",
+      "type": "Инструкция",
+      "scope": "Ключи клиентов и служебного парка",
+      "access": "internal_training",
+      "path": "documents/K-01_v1.txt",
+      "words": 77,
+      "bytes": 1052,
+      "sha256": "add5af502bb7631af021c3b0004defbc1f9d0823dd4434e5ba228860d90fb8be",
+      "related": [
+        "K-02_v1",
+        "D-01_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "K-01_v1#s1",
+          "heading": "Размещение",
+          "start": 175,
+          "end": 407
+        },
+        {
+          "section_id": "K-01_v1#s2",
+          "heading": "Передача",
+          "start": 409,
+          "end": 575
+        }
+      ]
+    },
+    {
+      "doc_id": "K-02_v1",
+      "code": "K-02",
+      "title": "Выдача запасного комплекта ключей",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Приёмка",
+      "type": "Инструкция",
+      "scope": "Временная выдача внутри сервиса",
+      "access": "internal_training",
+      "path": "documents/K-02_v1.txt",
+      "words": 76,
+      "bytes": 1150,
+      "sha256": "4bb6becf107228e2da713876d3775678f1a5963ad65f592b3c40b7c73e2d5e8b",
+      "related": [
+        "K-01_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "K-02_v1#s1",
+          "heading": "Получение",
+          "start": 180,
+          "end": 398
+        },
+        {
+          "section_id": "K-02_v1#s2",
+          "heading": "Возврат",
+          "start": 400,
+          "end": 626
+        }
+      ]
+    },
+    {
+      "doc_id": "M-01_v1",
+      "code": "M-01",
+      "title": "Пополнение запасов участка мойки",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Участок мойки",
+      "type": "Инструкция",
+      "scope": "Расходные материалы",
+      "access": "internal_training",
+      "path": "documents/M-01_v1.txt",
+      "words": 77,
+      "bytes": 1105,
+      "sha256": "cef1e7961b3c57070fcaee041d7a564c7e709ce26b355633a524437a80bcb60d",
+      "related": [
+        "M-02_v1",
+        "M-03_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "M-01_v1#s1",
+          "heading": "Плановая заявка",
+          "start": 173,
+          "end": 410
+        },
+        {
+          "section_id": "M-01_v1#s2",
+          "heading": "Досрочная выдача",
+          "start": 412,
+          "end": 602
+        }
+      ]
+    },
+    {
+      "doc_id": "M-02_v1",
+      "code": "M-02",
+      "title": "Закупка моющих средств",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Участок мойки",
+      "type": "Регламент",
+      "scope": "Личные расходы персонала мойки",
+      "access": "internal_training",
+      "path": "documents/M-02_v1.txt",
+      "words": 80,
+      "bytes": 1222,
+      "sha256": "560cd51ada562ce3cbb3204c1f32a6f922a1c71c5a255fd88ee02beb252820de",
+      "related": [
+        "M-01_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "M-02_v1#s1",
+          "heading": "Снабжение",
+          "start": 173,
+          "end": 431
+        },
+        {
+          "section_id": "M-02_v1#s2",
+          "heading": "Расходы",
+          "start": 433,
+          "end": 662
+        }
+      ]
+    },
+    {
+      "doc_id": "M-03_v1",
+      "code": "M-03",
+      "title": "Учёт повреждённой тары",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Участок мойки",
+      "type": "Инструкция",
+      "scope": "Приёмка средств для мойки",
+      "access": "internal_training",
+      "path": "documents/M-03_v1.txt",
+      "words": 78,
+      "bytes": 1072,
+      "sha256": "25944655e43b87760727d9b1867b20e7ec1b533bf9ed9d2b57f99ae879d7a41f",
+      "related": [
+        "M-01_v1",
+        "M-02_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "M-03_v1#s1",
+          "heading": "Осмотр",
+          "start": 169,
+          "end": 388
+        },
+        {
+          "section_id": "M-03_v1#s2",
+          "heading": "Замена",
+          "start": 390,
+          "end": 586
+        }
+      ]
+    },
+    {
+      "doc_id": "P-01_v1",
+      "code": "P-01",
+      "title": "Гостевой пропуск на парковку",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Охрана",
+      "type": "Положение",
+      "scope": "Въезд посетителей",
+      "access": "internal_training",
+      "path": "documents/P-01_v1.txt",
+      "words": 75,
+      "bytes": 1053,
+      "sha256": "f22484dc02ac9ef5a14c8c16da00f39b7bd0cf4baaf0768a67d894b5cc96107e",
+      "related": [
+        "P-02_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "P-01_v1#s1",
+          "heading": "Выдача",
+          "start": 159,
+          "end": 377
+        },
+        {
+          "section_id": "P-01_v1#s2",
+          "heading": "Выезд",
+          "start": 379,
+          "end": 575
+        }
+      ]
+    },
+    {
+      "doc_id": "P-02_v1",
+      "code": "P-02",
+      "title": "Ночная стоянка принятых автомобилей",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Охрана",
+      "type": "Положение",
+      "scope": "Хранение после закрытия сервиса",
+      "access": "internal_training",
+      "path": "documents/P-02_v1.txt",
+      "words": 77,
+      "bytes": 1071,
+      "sha256": "4baefc292f3210d4985ce4e4d3929576f84d9fe3803fc7359019d1a8cbeb0e37",
+      "related": [
+        "K-01_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "P-02_v1#s1",
+          "heading": "Постановка",
+          "start": 180,
+          "end": 409
+        },
+        {
+          "section_id": "P-02_v1#s2",
+          "heading": "Сверка",
+          "start": 411,
+          "end": 586
+        }
+      ]
+    },
+    {
+      "doc_id": "S-03_v1",
+      "code": "S-03",
+      "title": "Предоставление подменного автомобиля",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Сервисная служба",
+      "type": "Положение",
+      "scope": "Выдача автомобиля из подменного фонда",
+      "access": "internal_training",
+      "path": "documents/S-03_v1.txt",
+      "words": 182,
+      "bytes": 2787,
+      "sha256": "253d50cc963e53236fa429f333de99121c2168f8710a49b75a0c247d2d259163",
+      "related": [
+        "S-04_v1",
+        "C-09_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "S-03_v1#s1",
+          "heading": "Назначение",
+          "start": 197,
+          "end": 490
+        },
+        {
+          "section_id": "S-03_v1#s2",
+          "heading": "Проверка фонда",
+          "start": 492,
+          "end": 743
+        },
+        {
+          "section_id": "S-03_v1#s3",
+          "heading": "Разрешение",
+          "start": 745,
+          "end": 1054
+        },
+        {
+          "section_id": "S-03_v1#s4",
+          "heading": "Отсутствие машин",
+          "start": 1056,
+          "end": 1316
+        },
+        {
+          "section_id": "S-03_v1#s5",
+          "heading": "Выдача",
+          "start": 1318,
+          "end": 1509
+        }
+      ]
+    },
+    {
+      "doc_id": "S-04_v1",
+      "code": "S-04",
+      "title": "Передача и возврат подменной машины",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Сервисная служба",
+      "type": "Положение",
+      "scope": "Оформление фактической выдачи",
+      "access": "internal_training",
+      "path": "documents/S-04_v1.txt",
+      "words": 161,
+      "bytes": 2388,
+      "sha256": "8a839aed5c6d51414739606e4b8db3a086fb69617d40a90e6c640c10b058a2d9",
+      "related": [
+        "S-03_v1",
+        "K-01_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "S-04_v1#s1",
+          "heading": "Подготовка",
+          "start": 188,
+          "end": 472
+        },
+        {
+          "section_id": "S-04_v1#s2",
+          "heading": "Осмотр",
+          "start": 474,
+          "end": 746
+        },
+        {
+          "section_id": "S-04_v1#s3",
+          "heading": "Возврат",
+          "start": 748,
+          "end": 1011
+        },
+        {
+          "section_id": "S-04_v1#s4",
+          "heading": "Освобождение брони",
+          "start": 1013,
+          "end": 1296
+        }
+      ]
+    },
+    {
+      "doc_id": "S-07_v1",
+      "code": "S-07",
+      "title": "Сообщение срока выдачи автомобиля",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Сервисная служба",
+      "type": "Положение",
+      "scope": "Изменение сроков ремонта",
+      "access": "internal_training",
+      "path": "documents/S-07_v1.txt",
+      "words": 80,
+      "bytes": 1179,
+      "sha256": "e96f133f11bc59ab7fa48d4f66f409bdb3e4a90dcdb77fa343d2a0e730dac54d",
+      "related": [
+        "C-01_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "S-07_v1#s1",
+          "heading": "Основание",
+          "start": 181,
+          "end": 416
+        },
+        {
+          "section_id": "S-07_v1#s2",
+          "heading": "Перенос",
+          "start": 418,
+          "end": 642
+        }
+      ]
+    },
+    {
+      "doc_id": "T-01_v1",
+      "code": "T-01",
+      "title": "Общий порядок подготовки технического запроса",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Техническая служба",
+      "type": "Инструкция",
+      "scope": "Диагностика без установленной причины",
+      "access": "internal_training",
+      "path": "documents/T-01_v1.txt",
+      "words": 309,
+      "bytes": 4623,
+      "sha256": "f39568bb0980758144e751ef064bdf46b9e7150979c5ff1e6ccac6cbd2abeeb4",
+      "related": [
+        "T-05_v1",
+        "T-07_v1",
+        "T-11_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "T-01_v1#s1",
+          "heading": "Назначение",
+          "start": 209,
+          "end": 552
+        },
+        {
+          "section_id": "T-01_v1#s2",
+          "heading": "Идентификация",
+          "start": 554,
+          "end": 879
+        },
+        {
+          "section_id": "T-01_v1#s3",
+          "heading": "Жалоба",
+          "start": 881,
+          "end": 1166
+        },
+        {
+          "section_id": "T-01_v1#s4",
+          "heading": "Результаты",
+          "start": 1168,
+          "end": 1540
+        },
+        {
+          "section_id": "T-01_v1#s5",
+          "heading": "Пробелы и вопрос",
+          "start": 1542,
+          "end": 1895
+        },
+        {
+          "section_id": "T-01_v1#s6",
+          "heading": "Выпуск проекта",
+          "start": 1897,
+          "end": 2504
+        }
+      ]
+    },
+    {
+      "doc_id": "T-05_v1",
+      "code": "T-05",
+      "title": "Запрос на применение запасной части",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Техническая служба",
+      "type": "Инструкция",
+      "scope": "Согласование предполагаемой замены",
+      "access": "internal_training",
+      "path": "documents/T-05_v1.txt",
+      "words": 166,
+      "bytes": 2594,
+      "sha256": "0b98fecfab113125dfa1ebcac52b8ceab7e24aa84673e96045d00bbad40070d0",
+      "related": [
+        "T-01_v1",
+        "W-09_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "T-05_v1#s1",
+          "heading": "Назначение",
+          "start": 196,
+          "end": 489
+        },
+        {
+          "section_id": "T-05_v1#s2",
+          "heading": "Форма запроса",
+          "start": 491,
+          "end": 807
+        },
+        {
+          "section_id": "T-05_v1#s3",
+          "heading": "Проверка каталога",
+          "start": 809,
+          "end": 1084
+        },
+        {
+          "section_id": "T-05_v1#s4",
+          "heading": "Стоимость",
+          "start": 1086,
+          "end": 1402
+        }
+      ]
+    },
+    {
+      "doc_id": "T-07_v1",
+      "code": "T-07",
+      "title": "Повторное проявление неисправности",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Техническая служба",
+      "type": "Инструкция",
+      "scope": "Возврат после ремонта",
+      "access": "internal_training",
+      "path": "documents/T-07_v1.txt",
+      "words": 169,
+      "bytes": 2475,
+      "sha256": "d53671f078abd137b5c012c31b2bcdac7394e03ba7e0bba4452a628f1987be27",
+      "related": [
+        "T-01_v1",
+        "G-02_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "T-07_v1#s1",
+          "heading": "Идентификация",
+          "start": 182,
+          "end": 451
+        },
+        {
+          "section_id": "T-07_v1#s2",
+          "heading": "Хронология",
+          "start": 453,
+          "end": 816
+        },
+        {
+          "section_id": "T-07_v1#s3",
+          "heading": "Новые данные",
+          "start": 818,
+          "end": 1104
+        },
+        {
+          "section_id": "T-07_v1#s4",
+          "heading": "Решение",
+          "start": 1106,
+          "end": 1343
+        }
+      ]
+    },
+    {
+      "doc_id": "T-11_v1",
+      "code": "T-11",
+      "title": "Оформление результатов проверки давления",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Техническая служба",
+      "type": "Инструкция",
+      "scope": "Жалоба на течь и протокол измерения",
+      "access": "internal_training",
+      "path": "documents/T-11_v1.txt",
+      "words": 171,
+      "bytes": 2538,
+      "sha256": "a23686248402bda56097fdf4a2eeccdf4e257c05eed3ef4b3d7a8b4ccf3bbcdf",
+      "related": [
+        "T-01_v1",
+        "D-06_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "T-11_v1#s1",
+          "heading": "Назначение",
+          "start": 202,
+          "end": 451
+        },
+        {
+          "section_id": "T-11_v1#s2",
+          "heading": "Обязательные поля",
+          "start": 453,
+          "end": 736
+        },
+        {
+          "section_id": "T-11_v1#s3",
+          "heading": "Источники",
+          "start": 738,
+          "end": 1027
+        },
+        {
+          "section_id": "T-11_v1#s4",
+          "heading": "Контроль",
+          "start": 1029,
+          "end": 1379
+        }
+      ]
+    },
+    {
+      "doc_id": "TB-A-17_v1",
+      "code": "TB-A-17",
+      "title": "Повторный отказ блока управления",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Техническая служба",
+      "type": "Бюллетень",
+      "scope": "Модель A, номера 1000–1500",
+      "access": "internal_training",
+      "path": "documents/TB-A-17_v1.txt",
+      "words": 315,
+      "bytes": 4462,
+      "sha256": "08a4cbf38edac5503b2959f8d0975bbec85ed3dda2afa25b9d91f1c4d44c4261",
+      "related": [
+        "T-07_v1",
+        "T-01_v1",
+        "TB-A-18_v1",
+        "TB-B-17_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "TB-A-17_v1#s1",
+          "heading": "Границы серии",
+          "start": 187,
+          "end": 545
+        },
+        {
+          "section_id": "TB-A-17_v1#s2",
+          "heading": "Условие и действие",
+          "start": 547,
+          "end": 911
+        },
+        {
+          "section_id": "TB-A-17_v1#s3",
+          "heading": "Содержание журнала",
+          "start": 913,
+          "end": 1291
+        },
+        {
+          "section_id": "TB-A-17_v1#s4",
+          "heading": "Сопоставление визитов",
+          "start": 1293,
+          "end": 1621
+        },
+        {
+          "section_id": "TB-A-17_v1#s5",
+          "heading": "Технический запрос",
+          "start": 1623,
+          "end": 1966
+        },
+        {
+          "section_id": "TB-A-17_v1#s6",
+          "heading": "Смежные серии",
+          "start": 1968,
+          "end": 2442
+        }
+      ],
+      "model": "A",
+      "serial_min": 1000,
+      "serial_max": 1500
+    },
+    {
+      "doc_id": "TB-A-18_v1",
+      "code": "TB-A-18",
+      "title": "Задержка отображения наружной температуры",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Техническая служба",
+      "type": "Бюллетень",
+      "scope": "Модель A, номера 2000–2500",
+      "access": "internal_training",
+      "path": "documents/TB-A-18_v1.txt",
+      "words": 171,
+      "bytes": 2500,
+      "sha256": "1614d542b88eab414edfdaf545246fe117701cb4d4fe6e133d4f6275dcbcd544",
+      "related": [
+        "T-01_v1",
+        "TB-A-17_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "TB-A-18_v1#s1",
+          "heading": "Признаки",
+          "start": 196,
+          "end": 477
+        },
+        {
+          "section_id": "TB-A-18_v1#s2",
+          "heading": "Регистрация наблюдения",
+          "start": 479,
+          "end": 765
+        },
+        {
+          "section_id": "TB-A-18_v1#s3",
+          "heading": "Сравнение",
+          "start": 767,
+          "end": 1051
+        },
+        {
+          "section_id": "TB-A-18_v1#s4",
+          "heading": "Передача материалов",
+          "start": 1053,
+          "end": 1367
+        }
+      ],
+      "model": "A",
+      "serial_min": 2000,
+      "serial_max": 2500
+    },
+    {
+      "doc_id": "TB-B-17_v1",
+      "code": "TB-B-17",
+      "title": "Отказ блока управления на автомобилях серии B",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Техническая служба",
+      "type": "Бюллетень",
+      "scope": "Модель B, номера 1000–1500",
+      "access": "internal_training",
+      "path": "documents/TB-B-17_v1.txt",
+      "words": 171,
+      "bytes": 2367,
+      "sha256": "a2153dd4b73ab8ad3a44a9119f3ff5c840bbdb4206367036ec949a64868877ae",
+      "related": [
+        "T-01_v1",
+        "TB-A-17_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "TB-B-17_v1#s1",
+          "heading": "Применимость",
+          "start": 200,
+          "end": 450
+        },
+        {
+          "section_id": "TB-B-17_v1#s2",
+          "heading": "Первичная запись",
+          "start": 452,
+          "end": 763
+        },
+        {
+          "section_id": "TB-B-17_v1#s3",
+          "heading": "Особенность серии",
+          "start": 765,
+          "end": 1011
+        },
+        {
+          "section_id": "TB-B-17_v1#s4",
+          "heading": "Результат",
+          "start": 1013,
+          "end": 1301
+        }
+      ],
+      "model": "B",
+      "serial_min": 1000,
+      "serial_max": 1500
+    },
+    {
+      "doc_id": "TR-01_v1",
+      "code": "TR-01",
+      "title": "Проживание в служебной командировке",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Административный отдел",
+      "type": "Положение",
+      "scope": "Работники предприятия в командировке",
+      "access": "internal_training",
+      "path": "documents/TR-01_v1.txt",
+      "words": 75,
+      "bytes": 1222,
+      "sha256": "0ff9781c0053a4c938594882b1bf8822d8a04f6d7a5d023657f173f141a8173e",
+      "related": [
+        "C-01_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "TR-01_v1#s1",
+          "heading": "Получатели",
+          "start": 202,
+          "end": 436
+        },
+        {
+          "section_id": "TR-01_v1#s2",
+          "heading": "Отчётность",
+          "start": 438,
+          "end": 660
+        }
+      ]
+    },
+    {
+      "doc_id": "W-00_v1",
+      "code": "W-00",
+      "title": "Выбор формы и проверка гарантийного пакета",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Положение",
+      "scope": "Реестр профилей и порядок совместного применения правил",
+      "access": "internal_training",
+      "path": "documents/W-00_v1.txt",
+      "words": 504,
+      "bytes": 7487,
+      "sha256": "5e963e5ac028379f80b5049eeba0932c6421c3937220706f4add00381cb20af8",
+      "related": [
+        "W-01_v2",
+        "W-02_v1",
+        "W-03_v1",
+        "W-04_v1",
+        "W-05_v1",
+        "W-09_v1",
+        "W-14_v1",
+        "W-08_v1",
+        "D-06_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "W-00_v1#s1",
+          "heading": "Назначение",
+          "start": 223,
+          "end": 693
+        },
+        {
+          "section_id": "W-00_v1#s2",
+          "heading": "Источник назначения",
+          "start": 695,
+          "end": 1206
+        },
+        {
+          "section_id": "W-00_v1#s3",
+          "heading": "Профили",
+          "start": 1208,
+          "end": 1732
+        },
+        {
+          "section_id": "W-00_v1#s4",
+          "heading": "Дополнительные процедуры",
+          "start": 1734,
+          "end": 2178
+        },
+        {
+          "section_id": "W-00_v1#s5",
+          "heading": "Проверка каждой позиции",
+          "start": 2180,
+          "end": 2680
+        },
+        {
+          "section_id": "W-00_v1#s6",
+          "heading": "Условные позиции",
+          "start": 2682,
+          "end": 3160
+        },
+        {
+          "section_id": "W-00_v1#s7",
+          "heading": "Итог по делу",
+          "start": 3162,
+          "end": 3612
+        },
+        {
+          "section_id": "W-00_v1#s8",
+          "heading": "Проверка группы",
+          "start": 3614,
+          "end": 4065
+        }
+      ]
+    },
+    {
+      "doc_id": "W-01_v1",
+      "code": "W-01",
+      "title": "Форма гарантийного требования",
+      "revision": 1,
+      "status": "archived",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Инструкция",
+      "scope": "Прежняя сокращённая форма",
+      "access": "internal_training",
+      "path": "documents/W-01_v1.txt",
+      "words": 74,
+      "bytes": 1140,
+      "sha256": "e31432e8cdf95dd0c44f0aec764d064c937c9db30606e2a747effbd97f645445",
+      "related": [
+        "W-01_v2"
+      ],
+      "sections": [
+        {
+          "section_id": "W-01_v1#s1",
+          "heading": "Состав формы",
+          "start": 177,
+          "end": 384
+        },
+        {
+          "section_id": "W-01_v1#s2",
+          "heading": "Закрытие формы",
+          "start": 386,
+          "end": 620
+        }
+      ],
+      "replaced_by": "W-01_v2"
+    },
+    {
+      "doc_id": "W-01_v2",
+      "code": "W-01",
+      "title": "Форма гарантийного требования",
+      "revision": 2,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Инструкция",
+      "scope": "Основная форма и профиль W-01",
+      "access": "internal_training",
+      "path": "documents/W-01_v2.txt",
+      "words": 310,
+      "bytes": 4541,
+      "sha256": "ef6c085f62935eeb1583dbefb167eef687866eff12252ee8c862341b92f090a9",
+      "related": [
+        "W-00_v1",
+        "W-09_v1",
+        "D-07_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "W-01_v2#s1",
+          "heading": "Назначение",
+          "start": 185,
+          "end": 484
+        },
+        {
+          "section_id": "W-01_v2#s2",
+          "heading": "Поля формы",
+          "start": 486,
+          "end": 811
+        },
+        {
+          "section_id": "W-01_v2#s3",
+          "heading": "Заполнение",
+          "start": 813,
+          "end": 1202
+        },
+        {
+          "section_id": "W-01_v2#s4",
+          "heading": "Приложения",
+          "start": 1204,
+          "end": 1547
+        },
+        {
+          "section_id": "W-01_v2#s5",
+          "heading": "Возврат с замечаниями",
+          "start": 1549,
+          "end": 1945
+        },
+        {
+          "section_id": "W-01_v2#s6",
+          "heading": "Контроль перед передачей",
+          "start": 1947,
+          "end": 2474
+        }
+      ],
+      "replaces": "W-01_v1"
+    },
+    {
+      "doc_id": "W-02_v1",
+      "code": "W-02",
+      "title": "Гарантийное требование с историей обращений",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Инструкция",
+      "scope": "Профиль W-02, в том числе повторный ремонт",
+      "access": "internal_training",
+      "path": "documents/W-02_v1.txt",
+      "words": 311,
+      "bytes": 4674,
+      "sha256": "503a36235c61969affd895de74c470a9cb304c09ff2e005061df24ddff878084",
+      "related": [
+        "W-00_v1",
+        "D-06_v1",
+        "T-07_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "W-02_v1#s1",
+          "heading": "Назначение",
+          "start": 212,
+          "end": 544
+        },
+        {
+          "section_id": "W-02_v1#s2",
+          "heading": "Содержание формы",
+          "start": 546,
+          "end": 906
+        },
+        {
+          "section_id": "W-02_v1#s3",
+          "heading": "Постоянные вложения",
+          "start": 908,
+          "end": 1221
+        },
+        {
+          "section_id": "W-02_v1#s4",
+          "heading": "Повторное обращение",
+          "start": 1223,
+          "end": 1599
+        },
+        {
+          "section_id": "W-02_v1#s5",
+          "heading": "Работа с возвратом",
+          "start": 1601,
+          "end": 2009
+        },
+        {
+          "section_id": "W-02_v1#s6",
+          "heading": "Повторная передача",
+          "start": 2011,
+          "end": 2536
+        }
+      ]
+    },
+    {
+      "doc_id": "W-03_v1",
+      "code": "W-03",
+      "title": "Базовый пакет с фотографией дефекта",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Инструкция",
+      "scope": "Профиль W-03, обычное обращение",
+      "access": "internal_training",
+      "path": "documents/W-03_v1.txt",
+      "words": 165,
+      "bytes": 2428,
+      "sha256": "876ac90a1eb53f589f5d885a19f9620ccb4067791f158b74d78f46c7c7fc0d44",
+      "related": [
+        "W-00_v1",
+        "D-06_v1",
+        "W-09_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "W-03_v1#s1",
+          "heading": "Состав требования",
+          "start": 193,
+          "end": 482
+        },
+        {
+          "section_id": "W-03_v1#s2",
+          "heading": "Комплект вложений",
+          "start": 484,
+          "end": 754
+        },
+        {
+          "section_id": "W-03_v1#s3",
+          "heading": "Расхождение VIN",
+          "start": 756,
+          "end": 1078
+        },
+        {
+          "section_id": "W-03_v1#s4",
+          "heading": "Завершение проверки",
+          "start": 1080,
+          "end": 1330
+        }
+      ]
+    },
+    {
+      "doc_id": "W-04_v1",
+      "code": "W-04",
+      "title": "Идентификация автомобиля по материалам дела",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Инструкция",
+      "scope": "Профиль W-04, проверка принадлежности",
+      "access": "internal_training",
+      "path": "documents/W-04_v1.txt",
+      "words": 166,
+      "bytes": 2547,
+      "sha256": "6c73a81ad7315d5ec330c52fcd5c846bb92782c4cdaba7e4c1432bd7f21c6248",
+      "related": [
+        "W-00_v1",
+        "D-01_v1",
+        "D-06_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "W-04_v1#s1",
+          "heading": "Предмет проверки",
+          "start": 207,
+          "end": 501
+        },
+        {
+          "section_id": "W-04_v1#s2",
+          "heading": "Проверка принадлежности",
+          "start": 503,
+          "end": 806
+        },
+        {
+          "section_id": "W-04_v1#s3",
+          "heading": "Чужое вложение",
+          "start": 808,
+          "end": 1087
+        },
+        {
+          "section_id": "W-04_v1#s4",
+          "heading": "Итог",
+          "start": 1089,
+          "end": 1381
+        }
+      ]
+    },
+    {
+      "doc_id": "W-05_v1",
+      "code": "W-05",
+      "title": "Проверка подписи на диагностическом акте",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Инструкция",
+      "scope": "Профиль W-05, подписанный акт",
+      "access": "internal_training",
+      "path": "documents/W-05_v1.txt",
+      "words": 165,
+      "bytes": 2456,
+      "sha256": "4912123caf2de6bad01a853bd773391e6c9ba57764902bcdc0f4bdcd4c783be5",
+      "related": [
+        "W-00_v1",
+        "D-07_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "W-05_v1#s1",
+          "heading": "Комплект",
+          "start": 196,
+          "end": 484
+        },
+        {
+          "section_id": "W-05_v1#s2",
+          "heading": "Актуальность",
+          "start": 486,
+          "end": 728
+        },
+        {
+          "section_id": "W-05_v1#s3",
+          "heading": "Порядок исправления",
+          "start": 730,
+          "end": 1026
+        },
+        {
+          "section_id": "W-05_v1#s4",
+          "heading": "Повторная проверка",
+          "start": 1028,
+          "end": 1336
+        }
+      ]
+    },
+    {
+      "doc_id": "W-08_v1",
+      "code": "W-08",
+      "title": "Подача гарантийного требования и разбор просрочки",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Инструкция",
+      "scope": "Срок после ремонта, недоступность портала",
+      "access": "internal_training",
+      "path": "documents/W-08_v1.txt",
+      "words": 318,
+      "bytes": 4659,
+      "sha256": "ef9f6cd6134c173a3cd2326e1742ac9dddc1de623c729d41a591ca912ab68473",
+      "related": [
+        "IT-03_v1",
+        "W-00_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "W-08_v1#s1",
+          "heading": "Начальное событие",
+          "start": 217,
+          "end": 592
+        },
+        {
+          "section_id": "W-08_v1#s2",
+          "heading": "Срок",
+          "start": 594,
+          "end": 878
+        },
+        {
+          "section_id": "W-08_v1#s3",
+          "heading": "Подтверждение подачи",
+          "start": 880,
+          "end": 1194
+        },
+        {
+          "section_id": "W-08_v1#s4",
+          "heading": "Сведения о просрочке",
+          "start": 1196,
+          "end": 1527
+        },
+        {
+          "section_id": "W-08_v1#s5",
+          "heading": "Техническая проверка",
+          "start": 1529,
+          "end": 1852
+        },
+        {
+          "section_id": "W-08_v1#s6",
+          "heading": "Исключение",
+          "start": 1854,
+          "end": 2113
+        },
+        {
+          "section_id": "W-08_v1#s7",
+          "heading": "Проект обращения",
+          "start": 2115,
+          "end": 2527
+        }
+      ]
+    },
+    {
+      "doc_id": "W-09_v1",
+      "code": "W-09",
+      "title": "Расхождения в обязательных полях",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Инструкция",
+      "scope": "Несовпадение данных первичных документов",
+      "access": "internal_training",
+      "path": "documents/W-09_v1.txt",
+      "words": 165,
+      "bytes": 2467,
+      "sha256": "92b717f9f782f43bb77fa01a4e9440d1280fba4382e5708b9430981f8cd65ab9",
+      "related": [
+        "W-00_v1",
+        "D-07_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "W-09_v1#s1",
+          "heading": "Основание",
+          "start": 199,
+          "end": 452
+        },
+        {
+          "section_id": "W-09_v1#s2",
+          "heading": "Форма",
+          "start": 454,
+          "end": 799
+        },
+        {
+          "section_id": "W-09_v1#s3",
+          "heading": "Сверка",
+          "start": 801,
+          "end": 1092
+        },
+        {
+          "section_id": "W-09_v1#s4",
+          "heading": "Статус",
+          "start": 1094,
+          "end": 1339
+        }
+      ]
+    },
+    {
+      "doc_id": "W-14_v1",
+      "code": "W-14",
+      "title": "Замена утраченного оригинала акта диагностики",
+      "revision": 1,
+      "status": "active",
+      "revision_date": null,
+      "department": "Гарантийная служба",
+      "type": "Инструкция",
+      "scope": "Стандартный пакет и исключение при утрате",
+      "access": "internal_training",
+      "path": "documents/W-14_v1.txt",
+      "words": 314,
+      "bytes": 4566,
+      "sha256": "65f1b9d40e611fa4501ff9142fd70ca414e327292d4e1c1cd2fe5776411c32f0",
+      "related": [
+        "W-00_v1",
+        "D-07_v1"
+      ],
+      "sections": [
+        {
+          "section_id": "W-14_v1#s1",
+          "heading": "Назначение",
+          "start": 213,
+          "end": 502
+        },
+        {
+          "section_id": "W-14_v1#s2",
+          "heading": "Идентификация",
+          "start": 504,
+          "end": 744
+        },
+        {
+          "section_id": "W-14_v1#s3",
+          "heading": "Основной порядок",
+          "start": 746,
+          "end": 1012
+        },
+        {
+          "section_id": "W-14_v1#s4",
+          "heading": "Регистрация утраты",
+          "start": 1014,
+          "end": 1323
+        },
+        {
+          "section_id": "W-14_v1#s5",
+          "heading": "Заверение",
+          "start": 1325,
+          "end": 1573
+        },
+        {
+          "section_id": "W-14_v1#s6",
+          "heading": "Запрос на отклонение",
+          "start": 1575,
+          "end": 1898
+        },
+        {
+          "section_id": "W-14_v1#s7",
+          "heading": "Проверка полномочий",
+          "start": 1900,
+          "end": 2147
+        },
+        {
+          "section_id": "W-14_v1#s8",
+          "heading": "Условия исключения",
+          "start": 2149,
+          "end": 2480
+        }
+      ]
+    }
+  ]
+}

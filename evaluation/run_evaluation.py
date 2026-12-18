@@ -11,7 +11,7 @@ from tqdm.asyncio import tqdm_asyncio
 
 BASE_DIR = Path(__file__).resolve().parent
 DATASET_PATH = BASE_DIR / "dataset.xlsx"
-RESULTS_PATH = BASE_DIR / "prompt_engineering_results" / "v8_decomposition.xlsx"
+RESULTS_PATH = BASE_DIR / "prompt_engineering_results" / "v9_rag.xlsx"
 
 URL = "http://127.0.0.1:8000/openai/qwen3.5:4b"
 TEMPERATURE = 0.7
