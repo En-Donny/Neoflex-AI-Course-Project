@@ -12,3 +12,7 @@ PROMPT_DIR = ROOT / "prompts"
 RAG_PROMPT = "v9_rag.md"
 
 CURRENT_MAIN_PROMPT = "v8_decomposition.md"
+
+EVALUATION_DIR = ROOT / "evaluation"
+
+BENCHMARK_DIR = EVALUATION_DIR / "benchmark"

@@ -1,10 +1,10 @@
-import os
 import json
 from json_repair import repair_json
 from openai import AsyncOpenAI
 from jinja2 import Template
 from pydantic import BaseModel, ConfigDict, ValidationError
 from pathlib import Path
+from project_paths import PROMPT_DIR, RAG_PROMPT
 
 class LLMResponse(BaseModel):
 
@@ -13,7 +13,7 @@ class LLMResponse(BaseModel):
     question: str
     answer: str
     category: str
-    evidence_docs: list[str]
+    evidence_sections: list[str]
 
 
 class AsyncLLMConnectorBase:
@@ -22,10 +22,11 @@ class AsyncLLMConnectorBase:
     """
     def __init__(self,
                  session,
-                 system_prompt_dir="./",
-                 system_prompt_name="SYSTEM_PROMPT.md"
+                 system_prompt_dir=PROMPT_DIR,
+                system_prompt_name=RAG_PROMPT
     ):
         self.session = session
+        self.stable_connection = False
         self.request_headers = {
             "Content-Type": "application/json"
         }
@@ -80,8 +81,8 @@ class OllamaManualLLMConnector(AsyncLLMConnectorBase):
     """
     def __init__(self,
                  session,
-                 system_prompt_dir="./",
-                 system_prompt_name="SYSTEM_PROMPT.md"
+                 system_prompt_dir=PROMPT_DIR,
+                 system_prompt_name=RAG_PROMPT
     ):
         super().__init__(session, system_prompt_dir, system_prompt_name)
         self.base_url = "http://127.0.0.1:11434/api/"
@@ -155,8 +156,8 @@ class AsyncOpenAIAPIConnector(AsyncLLMConnectorBase):
     """
     def __init__(self,
                  session,
-                 system_prompt_dir="./",
-                 system_prompt_name = "SYSTEM_PROMPT.md",
+                 system_prompt_dir=PROMPT_DIR,
+                 system_prompt_name=RAG_PROMPT,
                  base_url="http://127.0.0.1:11434/v1",
                  api_key="ollama"):
         super().__init__(session, system_prompt_dir, system_prompt_name)
@@ -165,12 +166,21 @@ class AsyncOpenAIAPIConnector(AsyncLLMConnectorBase):
         self.client = AsyncOpenAI(base_url=self.base_url, api_key=self.api_key)
 
     async def connect(self):
+
         try:
-            res = await self.client.models.list()
+            await self.client.models.list()
+
             self.stable_connection = True
-            return self.stable_connection
-        except:
-            raise ConnectionError("Check provider server connection!")
+
+            return True
+
+        except Exception as exc:
+
+            self.stable_connection = False
+
+            raise ConnectionError(
+                "Check provider server connection!"
+            ) from exc
 
     async def generate(self, model, prompt, temperature):
         if self.stable_connection:
@@ -221,10 +231,22 @@ class AsyncOpenAIAPIConnector(AsyncLLMConnectorBase):
             input=texts
         )
 
+        items = sorted(
+            response.data,
+            key=lambda item: item.index
+        )
+
+        indices = [
+            item.index
+            for item in items
+        ]
+
+        if indices != list(range(len(texts))):
+            raise ValueError(
+                "Incorrect embedding response indices"
+            )
+
         return [
             item.embedding
-            for item in sorted(
-                response.data,
-                key=lambda x: x.index
-            )
+            for item in items
         ]

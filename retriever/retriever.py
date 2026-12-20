@@ -98,6 +98,13 @@ class Retriever:
         self.corpus_embeddings = None
         self.corpus_embeddings_path = None
 
+    def read_manifest(self):
+
+        return json.loads(
+            self.manifest_path.read_text(
+                encoding="utf-8"
+            )
+        )["documents"]
 
     def get_corpus_hash(self):
 
@@ -399,6 +406,16 @@ class Retriever:
                 self.base / doc["path"]
             ).read_text(encoding="utf-8")
 
+            actual_hash = hashlib.sha256(
+                content.encode("utf-8")
+            ).hexdigest()
+
+            if actual_hash != doc["sha256"]:
+                raise ValueError(
+                    f"Document {doc['doc_id']} "
+                    "does not match manifest"
+                )
+
             common_sections_part = (
                 f'{doc["type"]} {doc["code"]}. '
                 f'Редакция {doc["revision"]}.\n'
@@ -482,11 +499,7 @@ class Retriever:
         await self.create_corpus_embeddings()
         
 
-    async def fit(
-        self,
-        smooth_idf=True,
-        dense=False
-    ):
+    async def fit(self, smooth_idf=True, dense=False):
 
         self.tfidf_matrix = None
         self.bm25_matrix = None
@@ -494,6 +507,8 @@ class Retriever:
 
         self.corpus_embeddings = None
         self.corpus_embeddings_path = None
+
+        self.docs = self.read_manifest()
 
         self.section_division()
 
@@ -577,20 +592,27 @@ class Retriever:
         return self.get_results(bm25_scores, top_k)
 
 
-    async def search_semantic(self, query, top_k):
-        if self.corpus_embeddings is None:
-            try:
-                self.corpus_embeddings = np.load(self.corpus_embeddings_path)
-            except:
-                raise RuntimeError("Retrieval matrix of embeddings is not initialized")
+    async def search_semantic(self, query: str, top_k: int):
 
-        query_embedding = await self.get_embeddings([query])
-        query_embedding = query_embedding[0]
-        query_embedding_norm = np.linalg.norm(query_embedding)
-        if query_embedding_norm > 0:
-                    query_embedding /= query_embedding_norm
+        if self.corpus_embeddings is None:
+            raise RuntimeError(
+                "Call fit(dense=True) before semantic search"
+            )
+
+        query_embedding = (await self.get_embeddings([query]))[0]
+
+        query_norm = np.linalg.norm(query_embedding)
+
+        if not np.isfinite(query_norm) or query_norm == 0:
+            raise ValueError("Invalid query embedding")
+
+        query_embedding /= query_norm
+
+        if (self.corpus_embeddings.shape[1] != query_embedding.shape[0]):
+            raise ValueError("Embedding dimension mismatch")
 
         semantic_scores = self.corpus_embeddings @ query_embedding
+
         return self.get_results(semantic_scores, top_k)
 
 
@@ -708,10 +730,7 @@ class Retriever:
             return await self.hybrid_search(query, top_k)
 
         if method == "hybrid_intersection":
-            return await self.hybrid_intersection(
-                query,
-                top_k
-            )
+            return await self.hybrid_intersection(query, top_k)
 
         if method not in {"tfidf", "bm25"}:
             raise ValueError(f"Unknown search method: {method}")

@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 from pydantic import BaseModel
 from typing import Literal
@@ -19,6 +20,20 @@ from project_paths import PROMPT_DIR, RAG_PROMPT
 logger = logging.getLogger(__name__)
 
 BASE_DIR = Path(__file__).resolve().parent
+
+
+SEARCH_METHOD = os.getenv(
+    "RAG_METHOD",
+    "hybrid"
+).strip().lower()
+
+TOP_K = 5
+
+DENSE_METHODS = {
+    "dense",
+    "hybrid",
+    "hybrid_intersection"
+}
 
 
 class EmbeddingRequest(BaseModel):
@@ -49,7 +64,7 @@ async def lifespan(app: FastAPI):
                 embedding_connector=app.state.embedding_connector
             )
 
-            await app.state.retriever.fit(dense=True)
+            await app.state.retriever.fit(dense=SEARCH_METHOD in DENSE_METHODS)
 
             yield
 
@@ -64,8 +79,8 @@ async def retrieve_context(
     retriever: Retriever,
     prompt: str,
     initial_data: str = "",
-    method: str = "hybrid",
-    top_k: int = 5
+    method: str = SEARCH_METHOD,
+    top_k: int = TOP_K
 ):
 
     query = "\n".join(
@@ -122,6 +137,8 @@ async def generate(
         print(llm_connector.system_prompt)
         if check:
             try:
+                retrieval_start = perf_counter()
+
                 retrieved_data = (
                     await retrieve_context(
                         retriever=request.app.state.retriever,
@@ -129,6 +146,11 @@ async def generate(
                         initial_data=initial_data
                     )
                     if use_rag else []
+                )
+
+                retrieval_time = (
+                    perf_counter() - retrieval_start
+                    if use_rag else 0.0
                 )
             except Exception as exc:
 
@@ -160,7 +182,69 @@ async def generate(
             if isinstance(result, str):
                 result = json.loads(result)
 
+            if "error" in result:
+
+                raise HTTPException(
+                    status_code=502,
+                    detail=result["error"]
+                )
+
+            # Соответствие идентификаторов секций и документов
+            section_to_doc = {
+                doc["section_id"]: doc["doc_id"]
+                for doc in retrieved_data
+            }
+
+            # Секции, на которые сослалась модель
+            evidence_sections = list(
+                dict.fromkeys(result["evidence_sections"])
+            )
+
+            # Проверка существования секций в контексте
+            unknown_sections = (
+                set(evidence_sections) - section_to_doc.keys()
+            )
+
+            if unknown_sections:
+
+                logger.warning(
+                    "Unknown evidence sections: %s",
+                    unknown_sections
+                )
+
+                raise HTTPException(
+                    status_code=502,
+                    detail="LLM referenced unknown sections"
+                )
+
+            # Использованные секции
+            result["evidence_sections"] = evidence_sections
+
+            # Использованные документы
+            result["evidence_docs"] = list(
+                dict.fromkeys(
+                    section_to_doc[section_id]
+                    for section_id in evidence_sections
+                )
+            )
+
+            # Все найденные ретривером секции
+            result["retrieved_sections"] = [
+                doc["section_id"]
+                for doc in retrieved_data
+            ]
+
+            # Все найденные ретривером документы
+            result["retrieved_documents"] = list(
+                dict.fromkeys(
+                    doc["doc_id"]
+                    for doc in retrieved_data
+                )
+            )
+
+
             result.update(resp_info)
+            result["retrieval_time_s"] = retrieval_time
             result["generation_time_s"] = finish_time
 
             return result
